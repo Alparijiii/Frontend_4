@@ -1,0 +1,11 @@
+node_modules/
+components.json
+eslint.config.js
+package-lock.json
+package.json
+README.md
+tailwind.config.js
+tsconfig.app.json
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
